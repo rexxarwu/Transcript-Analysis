@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Service Call Transcript & Compliance Analysis</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">☎️</div>
+      <div>
+        <div class="title">Service Call Transcript & Analysis</div>
+        <div class="subtitle" id="metaLine">Loading…</div>
+      </div>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search transcript…" />
+      <select id="stageFilter" aria-label="Stage filter"></select>
+      <button id="clearBtn" class="btn">Clear</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel stages">
+      <h2>Stages</h2>
+      <div id="stageList" class="stageList"></div>
+      <div class="note">
+        <div class="noteTitle">How to read this</div>
+        <ul>
+          <li>Click a stage to jump & highlight transcript lines.</li>
+          <li>Use search to find keywords; results stay within the selected stage filter.</li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="panel transcript">
+      <div class="panelHeader">
+        <h2>Transcript</h2>
+        <div class="pill" id="resultPill">—</div>
+      </div>
+      <div id="transcriptList" class="transcriptList" role="list"></div>
+    </section>
+
+    <aside class="panel analysis">
+      <h2>Analysis</h2>
+      <div id="analysisCard" class="analysisCard">
+        <div class="muted">Select a stage to view compliance notes.</div>
+      </div>
+      <footer class="footer muted">
+        Built as a static site (no backend). Data is loaded from <code>data.json</code>.
+      </footer>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

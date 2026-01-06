@@ -1,0 +1,4252 @@
+{
+  "meta": {
+    "source": "transcript.srt",
+    "duration_seconds": 1928.77,
+    "generated_at": "2026-01-05"
+  },
+  "stages": [
+    {
+      "id": "intro",
+      "title": "Introduction & Rapport",
+      "start_s": 12.16,
+      "end_s": 52.0,
+      "analysis": {
+        "summary": "Technician greets the customer (\u201cHello\u2026Hey, Luis\u201d) and transitions into wrapping up after completing work. Minimal company/role identification is present.",
+        "checklist": {
+          "Introduction": {
+            "met": "Partial",
+            "notes": "Greets customer by name but does not clearly state technician name/company or purpose beyond 'got you all done'."
+          }
+        },
+        "sales_insights": "Good rapport/small talk helps tone, but missing a crisp professional intro and confirmation of customer needs at the start."
+      },
+      "quotes": [
+        {
+          "t": "00:00:12,160",
+          "text": "Hello. Hey, Luis. Got you all done. The reason that took so"
+        },
+        {
+          "t": "00:00:19,140",
+          "text": "was out there too. Okay, sure. I'd love to wrap up"
+        },
+        {
+          "t": "00:00:39,260",
+          "text": "I literally can't work from anywhere else but your home."
+        }
+      ]
+    },
+    {
+      "id": "solution",
+      "title": "Service Performed & Immediate Results",
+      "start_s": 52.0,
+      "end_s": 211.0,
+      "analysis": {
+        "summary": "Technician explains the observed temperature difference and that they performed a refrigerant 'charge' to improve performance, framing it as a temporary 'band-aid' due to the unit\u2019s age.",
+        "checklist": {
+          "Problem Diagnosis": {
+            "met": "Partial",
+            "notes": "Mentions prior low temperature readings and that the unit is old; limited explicit question/confirmation of symptoms during this segment."
+          },
+          "Solution Explanation": {
+            "met": "Met",
+            "notes": "Describes before/after temperatures and that a charge was performed; sets expectation it\u2019s a temporary fix."
+          }
+        },
+        "sales_insights": "Positioning the fix as temporary sets up a replacement conversation effectively, but could strengthen by restating the customer's original complaint and confirming it\u2019s resolved now."
+      },
+      "quotes": [
+        {
+          "t": "00:00:53,560",
+          "text": "man. But so just to. Let's go right to just the differences here."
+        },
+        {
+          "t": "00:01:01,820",
+          "text": "that before that below freezing temperature"
+        },
+        {
+          "t": "00:01:14,000",
+          "text": "Did a really fancy charge there for you and got you in"
+        },
+        {
+          "t": "00:01:22,260",
+          "text": "Bandaid. Sure. Yeah. It is old. It's an old unit."
+        }
+      ]
+    },
+    {
+      "id": "options",
+      "title": "Replacement Options Walkthrough (Upsell)",
+      "start_s": 211.0,
+      "end_s": 890.0,
+      "analysis": {
+        "summary": "Technician pivots into presenting multiple replacement configurations (including heat pumps), line-item inclusions (thermostat, electrical, filtration), guarantees, and warranty details. They discuss price differences and what\u2019s included in each option.",
+        "checklist": {
+          "Upsell Attempts": {
+            "met": "Met",
+            "notes": "Spends substantial time comparing equipment tiers/options and value drivers (efficiency, quietness, warranties, filtration)."
+          },
+          "Maintenance Plan Offer": {
+            "met": "Partial",
+            "notes": "Mentions maintenance program in relation to warranty matching, but not a clear standalone offer with price/benefits until later."
+          }
+        },
+        "sales_insights": "Strong consultative selling: options, value framing, and risk-reduction (warranty). Opportunity: ask more discovery questions (comfort goals, budget, timeline) before diving deep into line items."
+      },
+      "quotes": [
+        {
+          "t": "00:03:32,040",
+          "text": "to have a heat pump. And so heat Pumps are the next option."
+        },
+        {
+          "t": "00:11:34,000",
+          "text": "next, we have the thermostat credit back towards you. And this"
+        },
+        {
+          "t": "00:09:12,080",
+          "text": "A really cool thing. 10 year manufacturer warranty, 10 year compressor warranties."
+        },
+        {
+          "t": "00:09:17,020",
+          "text": "If you're on this maintenance program with us, we actually completely"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "title": "Install Logistics & System Placement",
+      "start_s": 890.0,
+      "end_s": 1150.0,
+      "analysis": {
+        "summary": "Discussion focuses on where to locate equipment (closet vs attic vs garage), emphasizing serviceability, maintenance access, efficiency, and ductwork implications.",
+        "checklist": {
+          "Problem Diagnosis": {
+            "met": "Met",
+            "notes": "Identifies practical constraints and consequences (serviceability, efficiency, ductwork replacement) tied to location choices."
+          },
+          "Solution Explanation": {
+            "met": "Met",
+            "notes": "Explains why attic/garage may be less ideal and what additional work would be required."
+          }
+        },
+        "sales_insights": "Good handling of objections and tradeoffs. Could quantify (e.g., estimated extra cost/time for garage move) to tighten decision-making."
+      },
+      "quotes": [
+        {
+          "t": "00:15:46,290",
+          "text": "it comes to keeping it in the closet, we are completely fine moving"
+        },
+        {
+          "t": "00:15:54,850",
+          "text": "I like to make sure my clients understand is serviceability,"
+        },
+        {
+          "t": "00:16:06,560",
+          "text": "moving it to the garage? That would be way harder."
+        }
+      ]
+    },
+    {
+      "id": "incentives",
+      "title": "Rebates, Financing, Next Steps",
+      "start_s": 1150.0,
+      "end_s": 1780.0,
+      "analysis": {
+        "summary": "Technician covers credits (thermostat), rebates (e.g., clean energy program), possible testing/permits, and financing monthly-payment framing. Customer indicates they want to review options with spouse and requests emailed estimates.",
+        "checklist": {
+          "Upsell Attempts": {
+            "met": "Met",
+            "notes": "Uses financing and rebates to reduce sticker shock and keep options attractive."
+          },
+          "Maintenance Plan Offer": {
+            "met": "Partial",
+            "notes": "Maintenance is referenced but the customer decision is not clearly guided toward enrolling."
+          }
+        },
+        "sales_insights": "Positive buying signals: customer likes 'quieter and more efficient' and 'not having gas leaks'. Missed opportunity: propose a concrete next step (scheduled follow-up call, on-site revisit, or decision deadline tied to rebate availability)."
+      },
+      "quotes": [
+        {
+          "t": "00:25:22,450",
+          "text": "You go, so for financing, can you show me the monthly payment"
+        },
+        {
+          "t": "00:29:15,990",
+          "text": "Email me these and then of course"
+        },
+        {
+          "t": "00:29:28,850",
+          "text": "thing being quieter and more efficient. Yeah. And not having gas leaks"
+        },
+        {
+          "t": "00:29:28,850",
+          "text": "thing being quieter and more efficient. Yeah. And not having gas leaks"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Closing, Payment & Courtesy",
+      "start_s": 1780.0,
+      "end_s": 1928.77,
+      "analysis": {
+        "summary": "Conversation transitions to settling payment (\u201cdo you need a Visa or MasterCard?\u201d). There is little evidence of a formal close (recap, thank-you, or confirmation of next steps).",
+        "checklist": {
+          "Closing & Thank You": {
+            "met": "Not met",
+            "notes": "No explicit thank-you/closing script captured; ends during payment capture."
+          }
+        },
+        "sales_insights": "Add a tight close: confirm emailed estimates + follow-up time, thank the customer, and reinforce value (today\u2019s fix + recommended path)."
+      },
+      "quotes": [
+        {
+          "t": "00:31:49,270",
+          "text": "a Visa or MasterCard?"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "start": "00:00:12,160",
+      "end": "00:00:15,640",
+      "start_s": 12.16,
+      "end_s": 15.64,
+      "text": "Hello. Hey, Luis. Got you all done. The reason that took so",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:16,140",
+      "end": "00:00:18,640",
+      "start_s": 16.14,
+      "end_s": 18.64,
+      "text": "long is I. I just kind of also built all your equipment options when I",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:19,140",
+      "end": "00:00:22,840",
+      "start_s": 19.14,
+      "end_s": 22.84,
+      "text": "was out there too. Okay, sure. I'd love to wrap up",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:23,340",
+      "end": "00:00:26,720",
+      "start_s": 23.34,
+      "end_s": 26.72,
+      "text": "with you here. Of course, of course. So what are you up",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:27,220",
+      "end": "00:00:29,120",
+      "start_s": 27.22,
+      "end_s": 29.12,
+      "text": "to for the rest of the day? Oh, keep working.",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:35,180",
+      "end": "00:00:38,780",
+      "start_s": 35.18,
+      "end_s": 38.78,
+      "text": "Yeah, yeah, most of the. Most of the day. Sometimes I go through.",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:39,260",
+      "end": "00:00:43,020",
+      "start_s": 39.26,
+      "end_s": 43.02,
+      "text": "I literally can't work from anywhere else but your home.",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:43,100",
+      "end": "00:00:43,740",
+      "start_s": 43.1,
+      "end_s": 43.74,
+      "text": "I know.",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:50,140",
+      "end": "00:00:53,060",
+      "start_s": 50.14,
+      "end_s": 53.06,
+      "text": "Yeah. AI is a big thing,",
+      "stage": "intro",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:53,560",
+      "end": "00:00:57,420",
+      "start_s": 53.56,
+      "end_s": 57.42,
+      "text": "man. But so just to. Let's go right to just the differences here.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:00:57,920",
+      "end": "00:01:01,320",
+      "start_s": 57.92,
+      "end_s": 61.32,
+      "text": "I just wanted to show you. So remember before how we had",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:01,820",
+      "end": "00:01:05,440",
+      "start_s": 61.82,
+      "end_s": 65.44,
+      "text": "that before that below freezing temperature",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:05,940",
+      "end": "00:01:09,600",
+      "start_s": 65.94,
+      "end_s": 69.6,
+      "text": "at 41. It's good to see. And now we",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:10,100",
+      "end": "00:01:12,240",
+      "start_s": 70.1,
+      "end_s": 72.24,
+      "text": "have that 20 degree difference as well.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:14,000",
+      "end": "00:01:17,880",
+      "start_s": 74.0,
+      "end_s": 77.88,
+      "text": "Did a really fancy charge there for you and got you in",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:18,380",
+      "end": "00:01:21,760",
+      "start_s": 78.38,
+      "end_s": 81.76,
+      "text": "good shape. All that to say. Definitely.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:22,260",
+      "end": "00:01:25,760",
+      "start_s": 82.26,
+      "end_s": 85.76,
+      "text": "Bandaid. Sure. Yeah. It is old. It's an old unit.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:25,990",
+      "end": "00:01:29,110",
+      "start_s": 85.99,
+      "end_s": 89.11,
+      "text": "Right. So when it comes",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:29,610",
+      "end": "00:01:33,070",
+      "start_s": 89.61,
+      "end_s": 93.07,
+      "text": "to just what to expect here in the future, I would say month to",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:33,570",
+      "end": "00:01:36,790",
+      "start_s": 93.57,
+      "end_s": 96.79,
+      "text": "two months. I think we'll start to see. Or even sooner we'll",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:37,290",
+      "end": "00:01:40,990",
+      "start_s": 97.29,
+      "end_s": 100.99,
+      "text": "start to see the efficiency drop again. And we still",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:41,490",
+      "end": "00:01:41,989",
+      "start_s": 101.49,
+      "end_s": 101.989,
+      "text": "have those mold issues.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:45,190",
+      "end": "00:01:48,550",
+      "start_s": 105.19,
+      "end_s": 108.55,
+      "text": "I did just want to show you some different equipment options. Of course.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:49,270",
+      "end": "00:01:51,190",
+      "start_s": 109.27,
+      "end_s": 111.19,
+      "text": "Oh, my goodness. Who is this?",
+      "stage": "solution",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:01:52,750",
+      "end": "00:01:55,310",
+      "start_s": 112.75,
+      "end_s": 115.31,
+      "text": "Yeah, this is Michelangelo. Michelangelo.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:01:56,190",
+      "end": "00:01:58,830",
+      "start_s": 116.19,
+      "end_s": 118.83,
+      "text": "I love cats. Get out of here. Aww.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:01,630",
+      "end": "00:02:05,270",
+      "start_s": 121.63,
+      "end_s": 125.27,
+      "text": "I have two cats and three dogs at home. So we",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:05,770",
+      "end": "00:02:08,990",
+      "start_s": 125.77,
+      "end_s": 128.99,
+      "text": "have quite the chaos household. We have two cats. There you go. Yeah.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:09,070",
+      "end": "00:02:12,910",
+      "start_s": 129.07,
+      "end_s": 132.91,
+      "text": "So the two equipment options, or there's a total of four",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:13,070",
+      "end": "00:02:16,350",
+      "start_s": 133.07,
+      "end_s": 136.35,
+      "text": "that I built. There's either",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:16,510",
+      "end": "00:02:19,090",
+      "start_s": 136.51,
+      "end_s": 139.09,
+      "text": "we replace like for like,",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:20,290",
+      "end": "00:02:23,690",
+      "start_s": 140.29,
+      "end_s": 143.69,
+      "text": "which will naturally be more efficient,",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:24,190",
+      "end": "00:02:27,370",
+      "start_s": 144.19,
+      "end_s": 147.37,
+      "text": "even though it's just going to be the updated version of what you have.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:27,870",
+      "end": "00:02:31,490",
+      "start_s": 147.87,
+      "end_s": 151.49,
+      "text": "It's going to be a new furnace, new coil, new condenser,",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:31,990",
+      "end": "00:02:35,410",
+      "start_s": 151.99,
+      "end_s": 155.41,
+      "text": "higher sear rating, better efficiency, but still like",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:35,910",
+      "end": "00:02:39,970",
+      "start_s": 155.91,
+      "end_s": 159.97,
+      "text": "the same type of equipment. The next",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:40,130",
+      "end": "00:02:43,890",
+      "start_s": 160.13,
+      "end_s": 163.89,
+      "text": "step beyond that is maintaining",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:44,790",
+      "end": "00:02:48,310",
+      "start_s": 164.79,
+      "end_s": 168.31,
+      "text": "gas heating, electric cooling, but upgrading",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:48,810",
+      "end": "00:02:52,230",
+      "start_s": 168.81,
+      "end_s": 172.23,
+      "text": "efficiency. And the interesting thing about that",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:52,730",
+      "end": "00:02:55,190",
+      "start_s": 172.73,
+      "end_s": 175.19,
+      "text": "is that actually ends up being the most expensive one of the four that I've",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:55,690",
+      "end": "00:02:59,110",
+      "start_s": 175.69,
+      "end_s": 179.11,
+      "text": "built. Are you familiar with natural gas phase",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:02:59,610",
+      "end": "00:03:03,070",
+      "start_s": 179.61,
+      "end_s": 183.07,
+      "text": "outs? No. Okay. So it is something like, let's say,",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:03,570",
+      "end": "00:03:06,830",
+      "start_s": 183.57,
+      "end_s": 186.83,
+      "text": "for instance, we have stove tops",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:07,330",
+      "end": "00:03:10,790",
+      "start_s": 187.33,
+      "end_s": 190.79,
+      "text": "being phased out. We do have gas water heaters being phased out.",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:11,340",
+      "end": "00:03:15,140",
+      "start_s": 191.34,
+      "end_s": 195.14,
+      "text": "We have gas furnaces being phased out. Are you",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:15,640",
+      "end": "00:03:18,940",
+      "start_s": 195.64,
+      "end_s": 198.94,
+      "text": "familiar with what California's goal is in every. Yeah, some of that. Yeah,",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:19,580",
+      "end": "00:03:23,340",
+      "start_s": 199.58,
+      "end_s": 203.34,
+      "text": "I like the idea. It's just kind of a lot. They want every house",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:23,840",
+      "end": "00:03:27,700",
+      "start_s": 203.84,
+      "end_s": 207.7,
+      "text": "to have a 200amp panel, have a bathtub",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:28,200",
+      "end": "00:03:31,540",
+      "start_s": 208.2,
+      "end_s": 211.54,
+      "text": "generator. They want every house to have solar, and they want every house",
+      "stage": "solution",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:32,040",
+      "end": "00:03:36,500",
+      "start_s": 212.04,
+      "end_s": 216.5,
+      "text": "to have a heat pump. And so heat Pumps are the next option.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:37,000",
+      "end": "00:03:41,010",
+      "start_s": 217.0,
+      "end_s": 221.01,
+      "text": "Yeah, heat pumps are actually just got introduced some more rebates.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:41,330",
+      "end": "00:03:45,130",
+      "start_s": 221.33,
+      "end_s": 225.13,
+      "text": "So even though those are the best possible system to",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:45,630",
+      "end": "00:03:49,290",
+      "start_s": 225.63,
+      "end_s": 229.29,
+      "text": "install, weirdly enough, those actually are getting quite affordable at the",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:49,790",
+      "end": "00:03:53,410",
+      "start_s": 229.79,
+      "end_s": 233.41,
+      "text": "moment. I'm used to them being actually our most expensive option.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:53,490",
+      "end": "00:03:57,570",
+      "start_s": 233.49,
+      "end_s": 237.57,
+      "text": "But rebates have been introduced that have made it a lot more reasonable.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:03:58,690",
+      "end": "00:04:02,370",
+      "start_s": 238.69,
+      "end_s": 242.37,
+      "text": "And then when it comes to the.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:04,190",
+      "end": "00:04:07,670",
+      "start_s": 244.19,
+      "end_s": 247.67,
+      "text": "The two different heating options, I just have two different types",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:08,170",
+      "end": "00:04:11,470",
+      "start_s": 248.17,
+      "end_s": 251.47,
+      "text": "of heat pumps that I'm building for you. So let's just",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:11,970",
+      "end": "00:04:15,910",
+      "start_s": 251.97,
+      "end_s": 255.91,
+      "text": "look at. I like to like higher efficiency and then two different. Still same",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:16,410",
+      "end": "00:04:20,270",
+      "start_s": 256.41,
+      "end_s": 260.27,
+      "text": "technology and then two heat pumps. Exactly. And so to start",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:20,770",
+      "end": "00:04:24,270",
+      "start_s": 260.77,
+      "end_s": 264.27,
+      "text": "off with, it's always important to realize these",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:24,770",
+      "end": "00:04:28,230",
+      "start_s": 264.77,
+      "end_s": 268.23,
+      "text": "are more expensive than investments than your normal investment into a",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:28,730",
+      "end": "00:04:31,470",
+      "start_s": 268.73,
+      "end_s": 271.47,
+      "text": "home. So I just wanted you to understand that a lot of our clients do",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:31,970",
+      "end": "00:04:35,110",
+      "start_s": 271.97,
+      "end_s": 275.11,
+      "text": "use different monthly options to take care of them. But let's just break down what",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:35,610",
+      "end": "00:04:39,890",
+      "start_s": 275.61,
+      "end_s": 279.89,
+      "text": "we do. So let's start off with the like for like we always come with",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:40,390",
+      "end": "00:04:44,290",
+      "start_s": 280.39,
+      "end_s": 284.29,
+      "text": "our guarantees. We have some really, really excellent guarantees that really just",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:44,790",
+      "end": "00:04:47,890",
+      "start_s": 284.79,
+      "end_s": 287.89,
+      "text": "show you that we're going to do a great job for you. We then start",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:48,390",
+      "end": "00:04:52,049",
+      "start_s": 288.39,
+      "end_s": 292.049,
+      "text": "off with our first cost. This is a newest nest",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:52,549",
+      "end": "00:04:55,530",
+      "start_s": 292.549,
+      "end_s": 295.53,
+      "text": "thermostat. We can switch this up.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:55,690",
+      "end": "00:04:58,970",
+      "start_s": 295.69,
+      "end_s": 298.97,
+      "text": "I just wanted to just simplify it, put something in that you guys are used",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:04:59,470",
+      "end": "00:05:03,530",
+      "start_s": 299.47,
+      "end_s": 303.53,
+      "text": "to. It will be just the most modern version. And then we",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:03,610",
+      "end": "00:05:07,090",
+      "start_s": 303.61,
+      "end_s": 307.09,
+      "text": "credit this back towards replacement at",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:07,590",
+      "end": "00:05:11,050",
+      "start_s": 307.59,
+      "end_s": 311.05,
+      "text": "the very end. So this 549 will be credited back towards",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:11,550",
+      "end": "00:05:14,650",
+      "start_s": 311.55,
+      "end_s": 314.65,
+      "text": "you. Then we talk about steps like what we need to do.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:14,970",
+      "end": "00:05:18,650",
+      "start_s": 314.97,
+      "end_s": 318.65,
+      "text": "AC removal, hall away and disposal, heater and removal.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:19,770",
+      "end": "00:05:23,530",
+      "start_s": 319.77,
+      "end_s": 323.53,
+      "text": "This is a really lengthy section. This is like typically",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:24,030",
+      "end": "00:05:27,690",
+      "start_s": 324.03,
+      "end_s": 327.69,
+      "text": "roughly one day, this amount of work we",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:29,530",
+      "end": "00:05:33,770",
+      "start_s": 329.53,
+      "end_s": 333.77,
+      "text": "remove, safely, demolish and dispose of your furnace,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:34,810",
+      "end": "00:05:37,370",
+      "start_s": 334.81,
+      "end_s": 337.37,
+      "text": "remove safely, remove the refrigerant,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:37,770",
+      "end": "00:05:39,770",
+      "start_s": 337.77,
+      "end_s": 339.77,
+      "text": "demolish and dispose of your ac.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:41,450",
+      "end": "00:05:44,730",
+      "start_s": 341.45,
+      "end_s": 344.73,
+      "text": "And that's I think like a pretty lengthy section.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:45,230",
+      "end": "00:05:48,810",
+      "start_s": 345.23,
+      "end_s": 348.81,
+      "text": "Got it. This next one may or may not come up, but I am including",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:49,310",
+      "end": "00:05:52,650",
+      "start_s": 349.31,
+      "end_s": 352.65,
+      "text": "it as a line item just in case it becomes relevant.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:53,530",
+      "end": "00:05:57,610",
+      "start_s": 353.53,
+      "end_s": 357.61,
+      "text": "Sometimes when we have water damage, I do see decayed",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:05:57,930",
+      "end": "00:06:01,850",
+      "start_s": 357.93,
+      "end_s": 361.85,
+      "text": "plywood in sections where there could be like mold growth or anything",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:02,350",
+      "end": "00:06:05,730",
+      "start_s": 362.35,
+      "end_s": 365.73,
+      "text": "like that. If we're seeing anything like that, we just cut that",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:06,230",
+      "end": "00:06:09,850",
+      "start_s": 366.23,
+      "end_s": 369.85,
+      "text": "plywood out and put new plywood in. Okay. That's in the inside. Oh yeah.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:11,130",
+      "end": "00:06:14,730",
+      "start_s": 371.13,
+      "end_s": 374.73,
+      "text": "Next. The new system is not going to be the same dimensions.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:14,810",
+      "end": "00:06:18,530",
+      "start_s": 374.81,
+      "end_s": 378.53,
+      "text": "It's going to be a little",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:19,030",
+      "end": "00:06:21,770",
+      "start_s": 379.03,
+      "end_s": 381.77,
+      "text": "bit smaller or a little bit wider, a little bit taller or something around there.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:22,330",
+      "end": "00:06:25,740",
+      "start_s": 382.33,
+      "end_s": 385.74,
+      "text": "And we do have to make sure the sheet metal connections",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:26,240",
+      "end": "00:06:29,460",
+      "start_s": 386.24,
+      "end_s": 389.46,
+      "text": "fit to it. We do any sheet metal necessary. Of course.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:29,860",
+      "end": "00:06:33,500",
+      "start_s": 389.86,
+      "end_s": 393.5,
+      "text": "Outside we have A fuse box. That's where I",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:34,000",
+      "end": "00:06:36,380",
+      "start_s": 394.0,
+      "end_s": 396.38,
+      "text": "remove it and work on it safely. We just put a new one in for",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:36,880",
+      "end": "00:06:40,100",
+      "start_s": 396.88,
+      "end_s": 400.1,
+      "text": "you. All the new electrical. There will be some new electrical in there.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:40,820",
+      "end": "00:06:43,940",
+      "start_s": 400.82,
+      "end_s": 403.94,
+      "text": "Currently there's a little on off switch in there called a safety shut off.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:44,180",
+      "end": "00:06:48,060",
+      "start_s": 404.18,
+      "end_s": 408.06,
+      "text": "We always come with a new one. Any new thermostat,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:48,560",
+      "end": "00:06:52,180",
+      "start_s": 408.56,
+      "end_s": 412.18,
+      "text": "wiring or connections, any new electrical whips, we install that for",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:52,680",
+      "end": "00:06:56,370",
+      "start_s": 412.68,
+      "end_s": 416.37,
+      "text": "you. We have circuit breakers on the",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:06:56,870",
+      "end": "00:06:59,690",
+      "start_s": 416.87,
+      "end_s": 419.69,
+      "text": "ac. We just prefer to have a brand new circuit breaker. So we just include",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:00,190",
+      "end": "00:07:04,650",
+      "start_s": 420.19,
+      "end_s": 424.65,
+      "text": "that with it. Thermostat wire, communication wire. This just means if",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:05,690",
+      "end": "00:07:09,049",
+      "start_s": 425.69,
+      "end_s": 429.049,
+      "text": "there is a need to rerun a thermostat wire,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:09,549",
+      "end": "00:07:12,930",
+      "start_s": 429.549,
+      "end_s": 432.93,
+      "text": "we absolutely would. And then H Vac permanent.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:13,430",
+      "end": "00:07:17,290",
+      "start_s": 433.43,
+      "end_s": 437.29,
+      "text": "We always pull permits. There is a",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:18,500",
+      "end": "00:07:21,620",
+      "start_s": 438.5,
+      "end_s": 441.62,
+      "text": "caveat for permit pulling.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:22,180",
+      "end": "00:07:25,580",
+      "start_s": 442.18,
+      "end_s": 445.58,
+      "text": "Usually they like to do a HERS test as well. Have you ever",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:26,080",
+      "end": "00:07:29,740",
+      "start_s": 446.08,
+      "end_s": 449.74,
+      "text": "heard of that before? No, I don't know what the HERS test is. It's like",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:30,240",
+      "end": "00:07:33,940",
+      "start_s": 450.24,
+      "end_s": 453.94,
+      "text": "an efficiency. It's a home efficiency test. And I",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:34,440",
+      "end": "00:07:38,220",
+      "start_s": 454.44,
+      "end_s": 458.22,
+      "text": "do know right now your home would not pass a HERS test because",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:38,720",
+      "end": "00:07:42,660",
+      "start_s": 458.72,
+      "end_s": 462.66,
+      "text": "of the condition of the ducting and a little bit of your insulation too.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:44,020",
+      "end": "00:07:47,900",
+      "start_s": 464.02,
+      "end_s": 467.9,
+      "text": "So we love to do HERS tests. But in order for us to",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:47,980",
+      "end": "00:07:51,620",
+      "start_s": 467.98,
+      "end_s": 471.62,
+      "text": "feel confident in doing that, we would need to do a little bit",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:52,120",
+      "end": "00:07:54,700",
+      "start_s": 472.12,
+      "end_s": 474.7,
+      "text": "with your ducting or consider modifying it.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:55,820",
+      "end": "00:07:59,140",
+      "start_s": 475.82,
+      "end_s": 479.14,
+      "text": "What that would look like is something. We do have a",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:07:59,640",
+      "end": "00:08:03,220",
+      "start_s": 479.64,
+      "end_s": 483.22,
+      "text": "promotion going on currently is sealing your ductwork,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:03,720",
+      "end": "00:08:07,820",
+      "start_s": 483.72,
+      "end_s": 487.82,
+      "text": "which just means no replacement. But we go to every single connection",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:07,900",
+      "end": "00:08:11,860",
+      "start_s": 487.9,
+      "end_s": 491.86,
+      "text": "and seal it thoroughly and then we can include a test.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:12,360",
+      "end": "00:08:15,670",
+      "start_s": 492.36,
+      "end_s": 495.67,
+      "text": "If we do that next. This is the total cost",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:16,170",
+      "end": "00:08:19,510",
+      "start_s": 496.17,
+      "end_s": 499.51,
+      "text": "of four R&E discounts. I do have a fair amount of discounts",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:20,010",
+      "end": "00:08:23,350",
+      "start_s": 500.01,
+      "end_s": 503.35,
+      "text": "that I've included. This is again the like for like option. And just to explain",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:23,850",
+      "end": "00:08:27,510",
+      "start_s": 503.85,
+      "end_s": 507.51,
+      "text": "what it comes with, I explained R410A. The refrigerant got phased",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:28,010",
+      "end": "00:08:31,750",
+      "start_s": 508.01,
+      "end_s": 511.75,
+      "text": "out. We have the newest style here, R32. This is",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:32,550",
+      "end": "00:08:35,750",
+      "start_s": 512.55,
+      "end_s": 515.75,
+      "text": "basically just the new standard for refrigerant.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:35,830",
+      "end": "00:08:39,030",
+      "start_s": 515.83,
+      "end_s": 519.03,
+      "text": "It is considered to be better for the environment. It's just",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:39,190",
+      "end": "00:08:42,499",
+      "start_s": 519.19,
+      "end_s": 522.499,
+      "text": "much less harmful to ozone layers in general.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:42,999",
+      "end": "00:08:45,619",
+      "start_s": 522.999,
+      "end_s": 525.619,
+      "text": "35% cooling savings, 30% heating savings.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:46,739",
+      "end": "00:08:50,379",
+      "start_s": 526.739,
+      "end_s": 530.379,
+      "text": "It is going to be the same similar type of technology. The sear",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:50,879",
+      "end": "00:08:54,299",
+      "start_s": 530.879,
+      "end_s": 534.299,
+      "text": "rating is up. You currently have a 12 seer. We install",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:54,799",
+      "end": "00:08:58,579",
+      "start_s": 534.799,
+      "end_s": 538.579,
+      "text": "a 15 and then we always include standard filtration for you",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:08:58,659",
+      "end": "00:09:02,419",
+      "start_s": 538.659,
+      "end_s": 542.419,
+      "text": "as basic. The motor is an improvement.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:02,919",
+      "end": "00:09:05,539",
+      "start_s": 542.919,
+      "end_s": 545.539,
+      "text": "So the fan motor inside of the system is an improvement.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:06,339",
+      "end": "00:09:11,580",
+      "start_s": 546.339,
+      "end_s": 551.58,
+      "text": "Way more reliable and way quieter. That's basically what this comes with now.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:12,080",
+      "end": "00:09:15,500",
+      "start_s": 552.08,
+      "end_s": 555.5,
+      "text": "A really cool thing. 10 year manufacturer warranty, 10 year compressor warranties.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:17,020",
+      "end": "00:09:20,660",
+      "start_s": 557.02,
+      "end_s": 560.66,
+      "text": "If you're on this maintenance program with us, we actually completely",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:21,160",
+      "end": "00:09:24,980",
+      "start_s": 561.16,
+      "end_s": 564.98,
+      "text": "match the manufacturer warranties. It's essentially 10 years parts and",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:25,480",
+      "end": "00:09:29,260",
+      "start_s": 565.48,
+      "end_s": 569.26,
+      "text": "10 year manufacturer warranty. And then moving",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:29,760",
+      "end": "00:09:33,420",
+      "start_s": 569.76,
+      "end_s": 573.42,
+      "text": "on, we'll just get to the first heat pump. Really very",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:33,920",
+      "end": "00:09:36,220",
+      "start_s": 573.92,
+      "end_s": 576.22,
+      "text": "similar line items. I'm not going to go through every single one this time.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:36,660",
+      "end": "00:09:40,780",
+      "start_s": 576.66,
+      "end_s": 580.78,
+      "text": "I wanted to pause at this one though. The technology we're",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:41,280",
+      "end": "00:09:44,820",
+      "start_s": 581.28,
+      "end_s": 584.82,
+      "text": "talking about with this heat pump is called an inverter.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:44,980",
+      "end": "00:09:48,220",
+      "start_s": 584.98,
+      "end_s": 588.22,
+      "text": "Have you ever heard of an inverter before? I have, yeah. Actually, you know what?",
+      "stage": "options",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:09:48,720",
+      "end": "00:09:51,860",
+      "start_s": 588.72,
+      "end_s": 591.86,
+      "text": "I saw your mini split. It actually mimics that technology,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:52,820",
+      "end": "00:09:56,180",
+      "start_s": 592.82,
+      "end_s": 596.18,
+      "text": "but in a ducted sense. So that's a ductless",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:09:56,580",
+      "end": "00:09:59,820",
+      "start_s": 596.58,
+      "end_s": 599.82,
+      "text": "heating and cooling system. This one we have that same",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:00,320",
+      "end": "00:10:03,700",
+      "start_s": 600.32,
+      "end_s": 603.7,
+      "text": "type of inverter technology where it ramps up and ramps down,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:04,490",
+      "end": "00:10:08,530",
+      "start_s": 604.49,
+      "end_s": 608.53,
+      "text": "except we're just attaching it to the ductwork. So the",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:09,030",
+      "end": "00:10:12,170",
+      "start_s": 609.03,
+      "end_s": 612.17,
+      "text": "main difference here just important to realize that it's going to heat and cool a",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:12,670",
+      "end": "00:10:15,450",
+      "start_s": 612.67,
+      "end_s": 615.45,
+      "text": "little bit differently. In general, everything is going to be an improvement.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:16,250",
+      "end": "00:10:20,010",
+      "start_s": 616.25,
+      "end_s": 620.01,
+      "text": "Cooling will be significantly better. Usually we're talking like",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:20,510",
+      "end": "00:10:22,170",
+      "start_s": 620.51,
+      "end_s": 622.17,
+      "text": "60% utility bill savings.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:23,530",
+      "end": "00:10:27,610",
+      "start_s": 623.53,
+      "end_s": 627.61,
+      "text": "The thing about heating side,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:27,690",
+      "end": "00:10:31,500",
+      "start_s": 627.69,
+      "end_s": 631.5,
+      "text": "it's just important to note usually they don't absolutely",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:32,000",
+      "end": "00:10:35,220",
+      "start_s": 632.0,
+      "end_s": 635.22,
+      "text": "kill it the same way old furnaces do. Old furnaces have flames.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:35,620",
+      "end": "00:10:38,580",
+      "start_s": 635.62,
+      "end_s": 638.58,
+      "text": "So obviously we're going to get really intense temperature coming out.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:38,900",
+      "end": "00:10:42,700",
+      "start_s": 638.9,
+      "end_s": 642.7,
+      "text": "These do heat a little bit less extreme, but still are",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:43,200",
+      "end": "00:10:46,180",
+      "start_s": 643.2,
+      "end_s": 646.18,
+      "text": "totally capable of. I'm familiar with the heat pump. You know about these? Okay,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:46,680",
+      "end": "00:10:50,100",
+      "start_s": 646.68,
+      "end_s": 650.1,
+      "text": "perfect. Everything else is the same. AC removal, hallway disposal, heater removal,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:50,260",
+      "end": "00:10:53,220",
+      "start_s": 650.26,
+      "end_s": 653.22,
+      "text": "plywood circuit breaker, thermostat permit.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:54,100",
+      "end": "00:10:57,540",
+      "start_s": 654.1,
+      "end_s": 657.54,
+      "text": "And there's the price before any discounts",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:10:58,040",
+      "end": "00:11:02,630",
+      "start_s": 658.04,
+      "end_s": 662.63,
+      "text": "or rebates. We then have our",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:03,130",
+      "end": "00:11:06,190",
+      "start_s": 663.13,
+      "end_s": 666.19,
+      "text": "discounts and rebates, which I realize I didn't include on the other option",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:06,690",
+      "end": "00:11:10,110",
+      "start_s": 666.69,
+      "end_s": 670.11,
+      "text": "here. But starting off, this existed on your other estimate too,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:10,590",
+      "end": "00:11:14,350",
+      "start_s": 670.59,
+      "end_s": 674.35,
+      "text": "is $1,800 off because we're able to reuse",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:14,750",
+      "end": "00:11:18,470",
+      "start_s": 674.75,
+      "end_s": 678.47,
+      "text": "the copper line set. Very resilient",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:18,970",
+      "end": "00:11:22,990",
+      "start_s": 678.97,
+      "end_s": 682.99,
+      "text": "to timing corrosion. If my install crew does",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:23,390",
+      "end": "00:11:26,550",
+      "start_s": 683.39,
+      "end_s": 686.55,
+      "text": "determine that your H Vac leak that you have",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:27,050",
+      "end": "00:11:30,160",
+      "start_s": 687.05,
+      "end_s": 690.16,
+      "text": "right now is in your copper line, we just still take care of it.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:30,720",
+      "end": "00:11:33,200",
+      "start_s": 690.72,
+      "end_s": 693.2,
+      "text": "But even with this savings in place,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:34,000",
+      "end": "00:11:37,400",
+      "start_s": 694.0,
+      "end_s": 697.4,
+      "text": "next, we have the thermostat credit back towards you. And this",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:37,900",
+      "end": "00:11:41,120",
+      "start_s": 697.9,
+      "end_s": 701.12,
+      "text": "is where we have some rebates. So Silicon Valley Clean Energy.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:41,440",
+      "end": "00:11:44,840",
+      "start_s": 701.44,
+      "end_s": 704.84,
+      "text": "I did just want to confirm, did you opt out of this program? You would",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:45,340",
+      "end": "00:11:48,080",
+      "start_s": 705.34,
+      "end_s": 708.08,
+      "text": "have to manually opt out of it. Yeah, I didn't. Okay, so you're good.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:48,880",
+      "end": "00:11:52,960",
+      "start_s": 708.88,
+      "end_s": 712.96,
+      "text": "So Silicon Valley Clean energy is a $2,500 off towards",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:53,040",
+      "end": "00:11:56,330",
+      "start_s": 713.04,
+      "end_s": 716.33,
+      "text": "heat pump updates. Next we have",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:11:56,570",
+      "end": "00:12:00,210",
+      "start_s": 716.57,
+      "end_s": 720.21,
+      "text": "tech which is one that just barely got reintroduced",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:00,710",
+      "end": "00:12:04,250",
+      "start_s": 720.71,
+      "end_s": 724.25,
+      "text": "like yesterday. So that's, that's really cool that it got introduced.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:05,770",
+      "end": "00:12:09,450",
+      "start_s": 725.77,
+      "end_s": 729.45,
+      "text": "And 1500 off here. What this is is",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:09,950",
+      "end": "00:12:13,490",
+      "start_s": 729.95,
+      "end_s": 733.49,
+      "text": "the fact that we're removing both a furnace and AC qualifies you for",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:13,990",
+      "end": "00:12:17,530",
+      "start_s": 733.99,
+      "end_s": 737.53,
+      "text": "this higher end one. So we handle what",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:18,030",
+      "end": "00:12:21,130",
+      "start_s": 738.03,
+      "end_s": 741.13,
+      "text": "we need to handle. There are things that you need to physically go in and",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:21,630",
+      "end": "00:12:26,140",
+      "start_s": 741.63,
+      "end_s": 746.14,
+      "text": "do. The only one for the SVCE is",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:26,640",
+      "end": "00:12:29,660",
+      "start_s": 746.64,
+      "end_s": 749.66,
+      "text": "you do. And this will be in a contract that you can just click on",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:30,160",
+      "end": "00:12:34,340",
+      "start_s": 750.16,
+      "end_s": 754.34,
+      "text": "easily. You do need to submit a full PG and E bill. Like every",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:34,840",
+      "end": "00:12:38,540",
+      "start_s": 754.84,
+      "end_s": 758.54,
+      "text": "bit, every page off a PG and E bill, and then we",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:39,040",
+      "end": "00:12:42,740",
+      "start_s": 759.04,
+      "end_s": 762.74,
+      "text": "do the rest. What they need from us is proof that",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:43,240",
+      "end": "00:12:47,300",
+      "start_s": 763.24,
+      "end_s": 767.3,
+      "text": "we've installed a inverter system and the",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:47,800",
+      "end": "00:12:51,130",
+      "start_s": 767.8,
+      "end_s": 771.13,
+      "text": "manufacturer label. We take care of that. Got it. For tech.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:51,930",
+      "end": "00:12:55,810",
+      "start_s": 771.93,
+      "end_s": 775.81,
+      "text": "Let's see. I think we",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:56,310",
+      "end": "00:12:59,370",
+      "start_s": 776.31,
+      "end_s": 779.37,
+      "text": "just take care of this one for you, so. Oh, you know what? This one",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:12:59,870",
+      "end": "00:13:03,890",
+      "start_s": 779.87,
+      "end_s": 783.89,
+      "text": "does require a HERS test to be done. So for",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:04,390",
+      "end": "00:13:07,610",
+      "start_s": 784.39,
+      "end_s": 787.61,
+      "text": "this area, I would love to include one of our promotions for you,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:08,110",
+      "end": "00:13:10,490",
+      "start_s": 788.11,
+      "end_s": 790.49,
+      "text": "which is where we just include a duct seal.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:11,850",
+      "end": "00:13:15,170",
+      "start_s": 791.85,
+      "end_s": 795.17,
+      "text": "And that would be something I can definitely do. So if that",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:15,670",
+      "end": "00:13:19,350",
+      "start_s": 795.67,
+      "end_s": 799.35,
+      "text": "passes a HERS test, I think you're all good. Mm. So your client has clear",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:19,850",
+      "end": "00:13:23,270",
+      "start_s": 799.85,
+      "end_s": 803.27,
+      "text": "record with the city. Yeah.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:23,770",
+      "end": "00:13:27,710",
+      "start_s": 803.77,
+      "end_s": 807.71,
+      "text": "As long as you have no failed permits, then it should pass.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:28,270",
+      "end": "00:13:31,910",
+      "start_s": 808.27,
+      "end_s": 811.91,
+      "text": "Failed permits, meaning like, you tried to. Pull a permit and it didn't work or",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:32,410",
+      "end": "00:13:35,630",
+      "start_s": 812.41,
+      "end_s": 815.63,
+      "text": "passed. It didn't pass inspection. I see. I see. For this.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:35,790",
+      "end": "00:13:38,870",
+      "start_s": 815.79,
+      "end_s": 818.87,
+      "text": "For your homework. For your homework. Because there was something. Okay, no problem.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:39,370",
+      "end": "00:13:42,550",
+      "start_s": 819.37,
+      "end_s": 822.55,
+      "text": "Okay. So it looks like you would qualify for this. The next",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:43,050",
+      "end": "00:13:46,510",
+      "start_s": 823.05,
+      "end_s": 826.51,
+      "text": "option will go to. And what was that option? Oh, total price.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:47,010",
+      "end": "00:13:49,850",
+      "start_s": 827.01,
+      "end_s": 829.85,
+      "text": "No, no. What was that option that you showed me? I. Yep.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:50,010",
+      "end": "00:13:53,810",
+      "start_s": 830.01,
+      "end_s": 833.81,
+      "text": "So you can actually see what's kind of funny is it's relatively",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:54,310",
+      "end": "00:13:57,810",
+      "start_s": 834.31,
+      "end_s": 837.81,
+      "text": "around the same price as a gap and actually a little bit less expensive,",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:13:58,310",
+      "end": "00:14:01,690",
+      "start_s": 838.31,
+      "end_s": 841.69,
+      "text": "weirdly. And what's really cool, I was actually talking to Alex that I was really",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:02,190",
+      "end": "00:14:06,850",
+      "start_s": 842.19,
+      "end_s": 846.85,
+      "text": "impressed. I just built your best",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:07,350",
+      "end": "00:14:11,290",
+      "start_s": 847.35,
+      "end_s": 851.29,
+      "text": "possible heat pump. This is like our branded unit. It's a daikin.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:11,770",
+      "end": "00:14:14,810",
+      "start_s": 851.77,
+      "end_s": 854.81,
+      "text": "Daikin we love to work with because they really like us.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:16,060",
+      "end": "00:14:19,700",
+      "start_s": 856.06,
+      "end_s": 859.7,
+      "text": "If you ever look up daikin products on Google and you look",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:20,200",
+      "end": "00:14:23,940",
+      "start_s": 860.2,
+      "end_s": 863.94,
+      "text": "up, like, install videos, you'll actually see my company installing",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:24,440",
+      "end": "00:14:27,860",
+      "start_s": 864.44,
+      "end_s": 867.86,
+      "text": "them because we do the worldwide training for",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:28,360",
+      "end": "00:14:30,900",
+      "start_s": 868.36,
+      "end_s": 870.9,
+      "text": "how to install daikin, so we just have a great partnership with them. So we",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:31,400",
+      "end": "00:14:34,980",
+      "start_s": 871.4,
+      "end_s": 874.98,
+      "text": "like to install them. But what's interesting is Bryant does",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:35,480",
+      "end": "00:14:39,300",
+      "start_s": 875.48,
+      "end_s": 879.3,
+      "text": "have a corner on a",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:39,800",
+      "end": "00:14:44,200",
+      "start_s": 879.8,
+      "end_s": 884.2,
+      "text": "type of technology. Heat pumps, on occasion enter",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:44,920",
+      "end": "00:14:49,040",
+      "start_s": 884.92,
+      "end_s": 889.04,
+      "text": "a defrost cycle, which is where it briefly stops",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:49,540",
+      "end": "00:14:53,240",
+      "start_s": 889.54,
+      "end_s": 893.24,
+      "text": "heating and it just runs itself alone to heat itself back up.",
+      "stage": "options",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:53,960",
+      "end": "00:14:58,560",
+      "start_s": 893.96,
+      "end_s": 898.56,
+      "text": "These are known to not really enter that. And the",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:14:59,060",
+      "end": "00:15:02,600",
+      "start_s": 899.06,
+      "end_s": 902.6,
+      "text": "brilliant. And it's just because of the way their coils are built, they have",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:03,080",
+      "end": "00:15:07,080",
+      "start_s": 903.08,
+      "end_s": 907.08,
+      "text": "a better Type of metal derivative in it that is",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:07,580",
+      "end": "00:15:10,570",
+      "start_s": 907.58,
+      "end_s": 910.57,
+      "text": "better at dissipating its own heat and keeping itself warm.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:10,720",
+      "end": "00:15:13,960",
+      "start_s": 910.72,
+      "end_s": 913.96,
+      "text": "Warm. The only time these ever enter defrost, which we",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:14,460",
+      "end": "00:15:18,360",
+      "start_s": 914.46,
+      "end_s": 918.36,
+      "text": "won't ever get to here in California, Is when they enter 18 degrees Fahrenheit.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:18,860",
+      "end": "00:15:21,960",
+      "start_s": 918.86,
+      "end_s": 921.96,
+      "text": "So it just won't happen. And it's just really funny if we look at like",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:22,460",
+      "end": "00:15:26,560",
+      "start_s": 922.46,
+      "end_s": 926.56,
+      "text": "the really high end furnace. It's just like. We really climbed the cost. I just.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:27,760",
+      "end": "00:15:31,080",
+      "start_s": 927.76,
+      "end_s": 931.08,
+      "text": "It's substantial. None of this option is moving the unit to",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:31,580",
+      "end": "00:15:35,160",
+      "start_s": 931.58,
+      "end_s": 935.16,
+      "text": "the top. No. Currently I haven't built that. We do have an",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:35,660",
+      "end": "00:15:38,990",
+      "start_s": 935.66,
+      "end_s": 938.99,
+      "text": "attic package. I would actually have to modify these estimates",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:39,490",
+      "end": "00:15:42,030",
+      "start_s": 939.49,
+      "end_s": 942.03,
+      "text": "to do that. The reason I'm starting like this is just. I just wanted you",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:42,530",
+      "end": "00:15:45,790",
+      "start_s": 942.53,
+      "end_s": 945.79,
+      "text": "to understand what it would look like to keep it in the closet. So when",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:46,290",
+      "end": "00:15:49,630",
+      "start_s": 946.29,
+      "end_s": 949.63,
+      "text": "it comes to keeping it in the closet, we are completely fine moving",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:50,130",
+      "end": "00:15:54,350",
+      "start_s": 950.13,
+      "end_s": 954.35,
+      "text": "it to your attic. Completely fine. The thing",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:54,850",
+      "end": "00:15:57,190",
+      "start_s": 954.85,
+      "end_s": 957.19,
+      "text": "I like to make sure my clients understand is serviceability,",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:15:57,910",
+      "end": "00:16:02,230",
+      "start_s": 957.91,
+      "end_s": 962.23,
+      "text": "maintenance and efficiency.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:02,860",
+      "end": "00:16:06,060",
+      "start_s": 962.86,
+      "end_s": 966.06,
+      "text": "That is the best location. Yeah. Because it's too hot up there. Precisely. What about",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:06,560",
+      "end": "00:16:08,460",
+      "start_s": 966.56,
+      "end_s": 968.46,
+      "text": "moving it to the garage? That would be way harder.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:09,580",
+      "end": "00:16:13,060",
+      "start_s": 969.58,
+      "end_s": 973.06,
+      "text": "Harder. Harder. So much more work. And we",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:13,560",
+      "end": "00:16:16,300",
+      "start_s": 973.56,
+      "end_s": 976.3,
+      "text": "would actually be forced to replace your ductwork entirely.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:17,660",
+      "end": "00:16:20,300",
+      "start_s": 977.66,
+      "end_s": 980.3,
+      "text": "And. And with this.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:20,780",
+      "end": "00:16:23,660",
+      "start_s": 980.78,
+      "end_s": 983.66,
+      "text": "The benefit of moving out to the attic, though, is you do get a full",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:24,160",
+      "end": "00:16:27,980",
+      "start_s": 984.16,
+      "end_s": 987.98,
+      "text": "closet. In general, it is a pretty. In regards",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:28,480",
+      "end": "00:16:31,260",
+      "start_s": 988.48,
+      "end_s": 991.26,
+      "text": "to airflow that enters the home, It's a pretty nice spot.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:32,680",
+      "end": "00:16:36,480",
+      "start_s": 992.68,
+      "end_s": 996.48,
+      "text": "It's just we do have to do some modifications. So just to explain an attic",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:36,980",
+      "end": "00:16:40,680",
+      "start_s": 996.98,
+      "end_s": 1000.68,
+      "text": "install, that intake",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:41,640",
+      "end": "00:16:44,800",
+      "start_s": 1001.64,
+      "end_s": 1004.8,
+      "text": "would no longer be used. We would add one",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:45,300",
+      "end": "00:16:49,440",
+      "start_s": 1005.3,
+      "end_s": 1009.44,
+      "text": "probably close to the center of the house. And our",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:49,940",
+      "end": "00:16:53,040",
+      "start_s": 1009.94,
+      "end_s": 1013.04,
+      "text": "systems are very quiet. But it is just something that we will have airflow here",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:53,540",
+      "end": "00:16:57,160",
+      "start_s": 1013.54,
+      "end_s": 1017.16,
+      "text": "now. And then we do have to run some new electrical.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:16:57,740",
+      "end": "00:17:00,780",
+      "start_s": 1017.74,
+      "end_s": 1020.78,
+      "text": "If we're not doing a new gas line, that's great.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:01,580",
+      "end": "00:17:03,500",
+      "start_s": 1021.58,
+      "end_s": 1023.5,
+      "text": "But we do have to install.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:07,900",
+      "end": "00:17:12,940",
+      "start_s": 1027.9,
+      "end_s": 1032.94,
+      "text": "We would have to install the intake here. And yeah.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:13,440",
+      "end": "00:17:17,100",
+      "start_s": 1033.44,
+      "end_s": 1037.1,
+      "text": "Closet systems, in regards to what the system itself likes is the best location.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:17,340",
+      "end": "00:17:20,740",
+      "start_s": 1037.34,
+      "end_s": 1040.74,
+      "text": "But at the end of the day, the systems are built for you. So if",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:21,240",
+      "end": "00:17:24,310",
+      "start_s": 1041.24,
+      "end_s": 1044.31,
+      "text": "we're moving it to the attic completely fine. I kind of forget at the top",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:24,810",
+      "end": "00:17:27,990",
+      "start_s": 1044.81,
+      "end_s": 1047.99,
+      "text": "of my head how much it adds to the project. It is depending on the",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:28,490",
+      "end": "00:17:32,070",
+      "start_s": 1048.49,
+      "end_s": 1052.07,
+      "text": "severity of necessary. I do think it adds at least 4,000 to it.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:32,790",
+      "end": "00:17:36,310",
+      "start_s": 1052.79,
+      "end_s": 1056.31,
+      "text": "But on the highest end, it would involve new ductwork.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:37,190",
+      "end": "00:17:40,550",
+      "start_s": 1057.19,
+      "end_s": 1060.55,
+      "text": "And then we add a fair amount to it.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:41,430",
+      "end": "00:17:44,550",
+      "start_s": 1061.43,
+      "end_s": 1064.55,
+      "text": "Okay. Okay. Yeah. What we don't like about it there is not so",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:45,050",
+      "end": "00:17:48,310",
+      "start_s": 1065.05,
+      "end_s": 1068.31,
+      "text": "much the cabinet is the noise. So the sway client or any of.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:48,810",
+      "end": "00:17:51,980",
+      "start_s": 1068.81,
+      "end_s": 1071.98,
+      "text": "Our units, that noise would be better.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:53,500",
+      "end": "00:17:56,940",
+      "start_s": 1073.5,
+      "end_s": 1076.94,
+      "text": "And what I can even do as an extra way",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:17:57,580",
+      "end": "00:18:01,060",
+      "start_s": 1077.58,
+      "end_s": 1081.06,
+      "text": "to make that noise even better is if",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:01,560",
+      "end": "00:18:04,899",
+      "start_s": 1081.56,
+      "end_s": 1084.899,
+      "text": "we swap the grill. So the grill right now has louvers.",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:05,399",
+      "end": "00:18:09,220",
+      "start_s": 1085.399,
+      "end_s": 1089.22,
+      "text": "Right. So when an airflow is pulled in and it does this, that naturally",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:09,720",
+      "end": "00:18:13,900",
+      "start_s": 1089.72,
+      "end_s": 1093.9,
+      "text": "creates noise. We can install an egg carton version",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:14,400",
+      "end": "00:18:17,170",
+      "start_s": 1094.4,
+      "end_s": 1097.17,
+      "text": "that has a square squares instead. And it's much, much,",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:18,130",
+      "end": "00:18:21,490",
+      "start_s": 1098.13,
+      "end_s": 1101.49,
+      "text": "much, much better for airflow. And when that happens, it makes it a",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:21,990",
+      "end": "00:18:25,970",
+      "start_s": 1101.99,
+      "end_s": 1105.97,
+      "text": "lot quieter, too. I did do a test one time on no change other",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:26,470",
+      "end": "00:18:30,130",
+      "start_s": 1106.47,
+      "end_s": 1110.13,
+      "text": "than the grill, and it did decrease noise by 20%",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:30,630",
+      "end": "00:18:33,810",
+      "start_s": 1110.63,
+      "end_s": 1113.81,
+      "text": "when I did that. So 20%",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:34,130",
+      "end": "00:18:37,570",
+      "start_s": 1114.13,
+      "end_s": 1117.57,
+      "text": "quieter, it would still get",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:39,010",
+      "end": "00:18:42,810",
+      "start_s": 1119.01,
+      "end_s": 1122.81,
+      "text": "on the noise. Not. It would be much less noisy",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:43,310",
+      "end": "00:18:47,310",
+      "start_s": 1123.31,
+      "end_s": 1127.31,
+      "text": "than this. But if we did do the basic furnace,",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:48,350",
+      "end": "00:18:51,870",
+      "start_s": 1128.35,
+      "end_s": 1131.87,
+      "text": "that's not going to be as quiet. But if we talk about inverters,",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:51,950",
+      "end": "00:18:55,470",
+      "start_s": 1131.95,
+      "end_s": 1135.47,
+      "text": "those actually can sometimes be hard, at least even",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:18:55,970",
+      "end": "00:18:58,110",
+      "start_s": 1135.97,
+      "end_s": 1138.11,
+      "text": "on type of thing. Do you even hear it running?",
+      "stage": "logistics",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:18:59,950",
+      "end": "00:19:03,270",
+      "start_s": 1139.95,
+      "end_s": 1143.27,
+      "text": "That makes sense. I can",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:03,770",
+      "end": "00:19:06,590",
+      "start_s": 1143.77,
+      "end_s": 1146.59,
+      "text": "hear it with the split unit. Yeah. So,",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:07,090",
+      "end": "00:19:10,710",
+      "start_s": 1147.09,
+      "end_s": 1150.71,
+      "text": "yeah, that technology gets introduced here. All that to say if",
+      "stage": "logistics",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:11,210",
+      "end": "00:19:14,720",
+      "start_s": 1151.21,
+      "end_s": 1154.72,
+      "text": "there's an inclusive, incredible cooling demand, it still will pull",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:15,220",
+      "end": "00:19:18,480",
+      "start_s": 1155.22,
+      "end_s": 1158.48,
+      "text": "a lot of airflow into itself, but that won't",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:18,980",
+      "end": "00:19:22,840",
+      "start_s": 1158.98,
+      "end_s": 1162.84,
+      "text": "happen that consistently. It would happen when it breaks 100 or when it's",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:23,340",
+      "end": "00:19:26,840",
+      "start_s": 1163.34,
+      "end_s": 1166.84,
+      "text": "105. Then it might be. It'll still be quieter than that, but it",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:27,340",
+      "end": "00:19:30,680",
+      "start_s": 1167.34,
+      "end_s": 1170.68,
+      "text": "will get to like equivalent air pressure going across itself.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:31,180",
+      "end": "00:19:34,400",
+      "start_s": 1171.18,
+      "end_s": 1174.4,
+      "text": "Okay, okay. All right. So the options I have are. Can I",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:34,900",
+      "end": "00:19:37,720",
+      "start_s": 1174.9,
+      "end_s": 1177.72,
+      "text": "see the prices again? Yeah, so. So all of these are going to be great",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:38,220",
+      "end": "00:19:38,560",
+      "start_s": 1178.22,
+      "end_s": 1178.56,
+      "text": "options for you.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:41,350",
+      "end": "00:19:43,590",
+      "start_s": 1181.35,
+      "end_s": 1183.59,
+      "text": "I do have to take this call. Feel free to review this.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:46,310",
+      "end": "00:19:46,790",
+      "start_s": 1186.31,
+      "end_s": 1186.79,
+      "text": "Hello?",
+      "stage": "incentives",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:19:53,670",
+      "end": "00:19:57,510",
+      "start_s": 1193.67,
+      "end_s": 1197.51,
+      "text": "Okay, I'm still talking to our client",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:19:58,010",
+      "end": "00:20:00,150",
+      "start_s": 1198.01,
+      "end_s": 1200.15,
+      "text": "here about different options. So I don't know.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:05,600",
+      "end": "00:20:05,920",
+      "start_s": 1205.6,
+      "end_s": 1205.92,
+      "text": "Yeah.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:15,760",
+      "end": "00:20:17,600",
+      "start_s": 1215.76,
+      "end_s": 1217.6,
+      "text": "I see that all these are.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:19,200",
+      "end": "00:20:22,840",
+      "start_s": 1219.2,
+      "end_s": 1222.84,
+      "text": "This one bent to the side. Yes. That's a",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:23,340",
+      "end": "00:20:27,040",
+      "start_s": 1223.34,
+      "end_s": 1227.04,
+      "text": "big difference too, is amount of room taken up outside.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:27,680",
+      "end": "00:20:31,040",
+      "start_s": 1227.68,
+      "end_s": 1231.04,
+      "text": "These are going to be taller systems. So it is actually. You know",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:31,540",
+      "end": "00:20:34,420",
+      "start_s": 1231.54,
+      "end_s": 1234.42,
+      "text": "what, it'll be very, very, really, really close to the same height,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:34,740",
+      "end": "00:20:37,860",
+      "start_s": 1234.74,
+      "end_s": 1237.86,
+      "text": "but they're like this thin. But they go.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:38,360",
+      "end": "00:20:41,700",
+      "start_s": 1238.36,
+      "end_s": 1241.7,
+      "text": "They go wide, though. Yeah, yeah, yeah. But my experience with",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:42,200",
+      "end": "00:20:44,500",
+      "start_s": 1242.2,
+      "end_s": 1244.5,
+      "text": "the other one is that it vents to the side, so it's kind of windy.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:44,580",
+      "end": "00:20:47,860",
+      "start_s": 1244.58,
+      "end_s": 1247.86,
+      "text": "It still will. It still will. Yeah. And what I like about",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:48,360",
+      "end": "00:20:51,780",
+      "start_s": 1248.36,
+      "end_s": 1251.78,
+      "text": "this one is that it vents to the top. I. I can",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:52,100",
+      "end": "00:20:55,700",
+      "start_s": 1252.1,
+      "end_s": 1255.7,
+      "text": "build a form of inverter that does do that.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:55,860",
+      "end": "00:20:58,940",
+      "start_s": 1255.86,
+      "end_s": 1258.94,
+      "text": "Yeah. If that's a.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:20:59,100",
+      "end": "00:21:02,540",
+      "start_s": 1259.1,
+      "end_s": 1262.54,
+      "text": "So they have these unit that bends upwards.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:03,040",
+      "end": "00:21:05,500",
+      "start_s": 1263.04,
+      "end_s": 1265.5,
+      "text": "Yep. The brand is Bosch.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:06,300",
+      "end": "00:21:09,900",
+      "start_s": 1266.3,
+      "end_s": 1269.9,
+      "text": "Very highly reviewed. Mostly actually highly reviewed from technicians,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:10,400",
+      "end": "00:21:14,260",
+      "start_s": 1270.4,
+      "end_s": 1274.26,
+      "text": "which is very cool. Technicians love working on them because they're very reliable.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:14,760",
+      "end": "00:21:16,900",
+      "start_s": 1274.76,
+      "end_s": 1276.9,
+      "text": "But I don't know where the Bosch would end up. But I do think it",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:17,400",
+      "end": "00:21:21,500",
+      "start_s": 1277.4,
+      "end_s": 1281.5,
+      "text": "would be roughly in that same area.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:21,820",
+      "end": "00:21:24,300",
+      "start_s": 1281.82,
+      "end_s": 1284.3,
+      "text": "The only thing we can find out with Bosch in a second.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:25,030",
+      "end": "00:21:28,830",
+      "start_s": 1285.03,
+      "end_s": 1288.83,
+      "text": "But you see how this says Energy Star, high heat. Mm. Whenever you see Energy",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:29,330",
+      "end": "00:21:32,950",
+      "start_s": 1289.33,
+      "end_s": 1292.95,
+      "text": "Star, that actually can qualify you for one further",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:33,450",
+      "end": "00:21:36,550",
+      "start_s": 1293.45,
+      "end_s": 1296.55,
+      "text": "rebate that you have to deal with completely on your own. We can't help you.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:37,750",
+      "end": "00:21:41,390",
+      "start_s": 1297.75,
+      "end_s": 1301.39,
+      "text": "It's a tax cut rebate. And usually",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:41,890",
+      "end": "00:21:45,350",
+      "start_s": 1301.89,
+      "end_s": 1305.35,
+      "text": "if you qualify for it, it's either a thousand dollars or $2,000.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:45,910",
+      "end": "00:21:49,350",
+      "start_s": 1305.91,
+      "end_s": 1309.35,
+      "text": "If we don't have Energy Star on it, you can't have that rebate. And Bosch",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:49,850",
+      "end": "00:21:53,260",
+      "start_s": 1309.85,
+      "end_s": 1313.26,
+      "text": "doesn't have that. I can find out. Okay, okay, okay. Got it, got it.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:21:53,420",
+      "end": "00:21:54,860",
+      "start_s": 1313.42,
+      "end_s": 1314.86,
+      "text": "Want me to just find out real quick?",
+      "stage": "incentives",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:21:56,700",
+      "end": "00:22:00,260",
+      "start_s": 1316.7,
+      "end_s": 1320.26,
+      "text": "Sure, sure. Okay. Let me just modify this estimate to. Be a Bosch,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:22:00,760",
+      "end": "00:22:03,220",
+      "start_s": 1320.76,
+      "end_s": 1323.22,
+      "text": "but leave that one there. I will. I'm just going to duplicate it and we'll",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:22:03,720",
+      "end": "00:22:04,300",
+      "start_s": 1323.72,
+      "end_s": 1324.3,
+      "text": "switch it over to a Bosch.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:22:30,230",
+      "end": "00:22:38,190",
+      "start_s": 1350.23,
+      "end_s": 1358.19,
+      "text": "Okay. It does have Energy Star. So the",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:22:38,690",
+      "end": "00:22:42,430",
+      "start_s": 1358.69,
+      "end_s": 1362.43,
+      "text": "difference is this one will have. It won't",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:22:42,930",
+      "end": "00:22:46,730",
+      "start_s": 1362.93,
+      "end_s": 1366.73,
+      "text": "have the high heat feature. So let me just get. Where did I",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:22:47,230",
+      "end": "00:22:48,290",
+      "start_s": 1367.23,
+      "end_s": 1368.29,
+      "text": "put that estimate as this one? Right.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:03,970",
+      "end": "00:23:04,690",
+      "start_s": 1383.97,
+      "end_s": 1384.69,
+      "text": "There we go.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:09,580",
+      "end": "00:23:09,820",
+      "start_s": 1389.58,
+      "end_s": 1389.82,
+      "text": "It.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:37,990",
+      "end": "00:23:40,630",
+      "start_s": 1417.99,
+      "end_s": 1420.63,
+      "text": "Okay. So now we have.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:47,590",
+      "end": "00:23:51,830",
+      "start_s": 1427.59,
+      "end_s": 1431.83,
+      "text": "It's funny. They all end up being in the same price range. So it's again,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:52,330",
+      "end": "00:23:55,470",
+      "start_s": 1432.33,
+      "end_s": 1435.47,
+      "text": "in regards to technology, the only thing that the Bryant",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:55,970",
+      "end": "00:23:58,470",
+      "start_s": 1435.97,
+      "end_s": 1438.47,
+      "text": "has over the other ones is that it doesn't enter defrost as often.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:23:59,430",
+      "end": "00:24:03,180",
+      "start_s": 1439.43,
+      "end_s": 1443.18,
+      "text": "In California, though, we really don't enter. Are defrosting. I had a heat",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:03,680",
+      "end": "00:24:07,300",
+      "start_s": 1443.68,
+      "end_s": 1447.3,
+      "text": "pump before in another place. Never had a problem with it. Yeah, 20 years",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:07,800",
+      "end": "00:24:10,980",
+      "start_s": 1447.8,
+      "end_s": 1450.98,
+      "text": "ago. And it was here in California. Yeah. So I think it's just. It will",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:11,480",
+      "end": "00:24:15,260",
+      "start_s": 1451.48,
+      "end_s": 1455.26,
+      "text": "just very rarely enter a defrost cycle. But this",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:15,760",
+      "end": "00:24:18,860",
+      "start_s": 1455.76,
+      "end_s": 1458.86,
+      "text": "one just has that better feature. Yeah, exactly. Yeah.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:19,360",
+      "end": "00:24:23,340",
+      "start_s": 1459.36,
+      "end_s": 1463.34,
+      "text": "Okay. Okay. And how long does it take to install the system?",
+      "stage": "incentives",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:24:23,820",
+      "end": "00:24:27,100",
+      "start_s": 1463.82,
+      "end_s": 1467.1,
+      "text": "If we are doing a heat pump, it's going to",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:27,600",
+      "end": "00:24:30,740",
+      "start_s": 1467.6,
+      "end_s": 1470.74,
+      "text": "be roughly two or three days. Because there is",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:31,240",
+      "end": "00:24:33,980",
+      "start_s": 1471.24,
+      "end_s": 1473.98,
+      "text": "a lot of work that goes into a heat pump. If it was a gas",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:34,300",
+      "end": "00:24:37,340",
+      "start_s": 1474.3,
+      "end_s": 1477.34,
+      "text": "system to existing ac, I would say one to two days.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:38,620",
+      "end": "00:24:41,660",
+      "start_s": 1478.62,
+      "end_s": 1481.66,
+      "text": "And then there is still a promotion. I haven't even included any of these.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:42,140",
+      "end": "00:24:46,300",
+      "start_s": 1482.14,
+      "end_s": 1486.3,
+      "text": "And that would be duct sealing. And those",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:47,579",
+      "end": "00:24:51,580",
+      "start_s": 1487.579,
+      "end_s": 1491.58,
+      "text": "that also can take close to a day too. But depending on",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:51,820",
+      "end": "00:24:55,740",
+      "start_s": 1491.82,
+      "end_s": 1495.74,
+      "text": "time frames, we have an install crew or two",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:56,240",
+      "end": "00:24:58,850",
+      "start_s": 1496.24,
+      "end_s": 1498.85,
+      "text": "out here for you. If you have two, it really speeds up things. Things up.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:24:59,350",
+      "end": "00:25:02,690",
+      "start_s": 1499.35,
+      "end_s": 1502.69,
+      "text": "So that's either two guys or four guys. Okay. Okay.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:02,770",
+      "end": "00:25:05,970",
+      "start_s": 1502.77,
+      "end_s": 1505.97,
+      "text": "And all right. I understand the options. That's fine.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:06,930",
+      "end": "00:25:08,850",
+      "start_s": 1506.93,
+      "end_s": 1508.85,
+      "text": "I'm not. I would be interested on.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:09,810",
+      "end": "00:25:13,490",
+      "start_s": 1509.81,
+      "end_s": 1513.49,
+      "text": "On, on the heat pump. Maybe these,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:14,050",
+      "end": "00:25:17,890",
+      "start_s": 1514.05,
+      "end_s": 1517.89,
+      "text": "these two. I'm not interested on the gas. Sure. And I guess. And then the",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:18,390",
+      "end": "00:25:21,250",
+      "start_s": 1518.39,
+      "end_s": 1521.25,
+      "text": "other thing I noticed is that you also have financing. I do, yeah.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:22,450",
+      "end": "00:25:26,410",
+      "start_s": 1522.45,
+      "end_s": 1526.41,
+      "text": "You go, so for financing, can you show me the monthly payment",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:26,910",
+      "end": "00:25:28,610",
+      "start_s": 1526.91,
+      "end_s": 1528.61,
+      "text": "and for how long is that? So we have.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:30,660",
+      "end": "00:25:34,260",
+      "start_s": 1530.66,
+      "end_s": 1534.26,
+      "text": "We have. Let's go to the Bosch, since that's the one that you like the",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:34,760",
+      "end": "00:25:35,860",
+      "start_s": 1534.76,
+      "end_s": 1535.86,
+      "text": "idea of having airflow up.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:37,780",
+      "end": "00:25:41,180",
+      "start_s": 1537.78,
+      "end_s": 1541.18,
+      "text": "We'll look at financing. So we'll",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:41,680",
+      "end": "00:25:44,100",
+      "start_s": 1541.68,
+      "end_s": 1544.1,
+      "text": "look at wintime offers July.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:47,140",
+      "end": "00:25:50,260",
+      "start_s": 1547.14,
+      "end_s": 1550.26,
+      "text": "So these are just all of our options that we have. So we have",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:50,660",
+      "end": "00:25:54,300",
+      "start_s": 1550.66,
+      "end_s": 1554.3,
+      "text": "120 month, 8.99 interest with",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:54,800",
+      "end": "00:25:58,400",
+      "start_s": 1554.8,
+      "end_s": 1558.4,
+      "text": "autopay. So you don't have to do anything. 180. So much longer term",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:25:58,560",
+      "end": "00:26:02,400",
+      "start_s": 1558.56,
+      "end_s": 1562.4,
+      "text": "with 9.99. This is our most. These two",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:02,640",
+      "end": "00:26:06,640",
+      "start_s": 1562.64,
+      "end_s": 1566.64,
+      "text": "are our most commonly used. Good leap,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:06,720",
+      "end": "00:26:10,080",
+      "start_s": 1566.72,
+      "end_s": 1570.08,
+      "text": "actually just barely just gave us access to this this month.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:10,640",
+      "end": "00:26:13,880",
+      "start_s": 1570.64,
+      "end_s": 1573.88,
+      "text": "It was supposed to end on the 15th, so I'm surprised it's still",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:14,380",
+      "end": "00:26:18,000",
+      "start_s": 1574.38,
+      "end_s": 1578.0,
+      "text": "going on. But the 12 months,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:18,500",
+      "end": "00:26:22,200",
+      "start_s": 1578.5,
+      "end_s": 1582.2,
+      "text": "no interest just means that if you do pay it off in 12",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:22,700",
+      "end": "00:26:26,050",
+      "start_s": 1582.7,
+      "end_s": 1586.05,
+      "text": "months, you just pay the same as cash.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:26,550",
+      "end": "00:26:29,930",
+      "start_s": 1586.55,
+      "end_s": 1589.93,
+      "text": "Like there's no interest rate or anything. This is just a",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:30,430",
+      "end": "00:26:33,490",
+      "start_s": 1590.43,
+      "end_s": 1593.49,
+      "text": "very common one because the low interest rate and it just goes on for a",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:33,990",
+      "end": "00:26:38,050",
+      "start_s": 1593.99,
+      "end_s": 1598.05,
+      "text": "little bit of a longer term. And yeah, I think",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:38,550",
+      "end": "00:26:40,290",
+      "start_s": 1598.55,
+      "end_s": 1600.29,
+      "text": "when it comes to this one that we're seeing.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:46,450",
+      "end": "00:26:50,190",
+      "start_s": 1606.45,
+      "end_s": 1610.19,
+      "text": "When. It comes to this payment that we're seeing",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:50,690",
+      "end": "00:26:54,190",
+      "start_s": 1610.69,
+      "end_s": 1614.19,
+      "text": "there, that's including the 5.991 for this, for the 60 months.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:26:54,910",
+      "end": "00:26:59,710",
+      "start_s": 1614.91,
+      "end_s": 1619.71,
+      "text": "60 months. 5 years of. 5 year 335.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:00,510",
+      "end": "00:27:01,230",
+      "start_s": 1620.51,
+      "end_s": 1621.23,
+      "text": "And that.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:03,870",
+      "end": "00:27:06,510",
+      "start_s": 1623.87,
+      "end_s": 1626.51,
+      "text": "That includes the promotions area.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:07,310",
+      "end": "00:27:10,470",
+      "start_s": 1627.31,
+      "end_s": 1630.47,
+      "text": "Yeah, there's still some line items in regards to promotions I haven't",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:10,970",
+      "end": "00:27:14,670",
+      "start_s": 1630.97,
+      "end_s": 1634.67,
+      "text": "included. But this is baseline equipment.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:15,830",
+      "end": "00:27:19,230",
+      "start_s": 1635.83,
+      "end_s": 1639.23,
+      "text": "And what is the monthly payment with the one that you showed me that I",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:19,730",
+      "end": "00:27:22,550",
+      "start_s": 1639.73,
+      "end_s": 1642.55,
+      "text": "can pay off earlier in a. Year, that type of one.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:22,790",
+      "end": "00:27:26,550",
+      "start_s": 1642.79,
+      "end_s": 1646.55,
+      "text": "So you don't need to pay anything for a full",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:27,050",
+      "end": "00:27:30,910",
+      "start_s": 1647.05,
+      "end_s": 1650.91,
+      "text": "year if you don't want. You actually do have the ability to take",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:31,410",
+      "end": "00:27:33,590",
+      "start_s": 1651.41,
+      "end_s": 1653.59,
+      "text": "a year off of payments entirely.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:34,790",
+      "end": "00:27:38,470",
+      "start_s": 1654.79,
+      "end_s": 1658.47,
+      "text": "But then if it goes to that, I think it's not a nasty interest rate.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:38,970",
+      "end": "00:27:42,750",
+      "start_s": 1658.97,
+      "end_s": 1662.75,
+      "text": "It's something around 10%. Oh, I see what you're saying. It's not a horrible,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:43,250",
+      "end": "00:27:46,480",
+      "start_s": 1663.25,
+      "end_s": 1666.48,
+      "text": "horrible interest rate, but there is an interest rate there, so. Oh. So basically paying",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:46,980",
+      "end": "00:27:50,600",
+      "start_s": 1666.98,
+      "end_s": 1670.6,
+      "text": "the full amount within the year and whatever. But the nice thing is you",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:51,100",
+      "end": "00:27:54,760",
+      "start_s": 1671.1,
+      "end_s": 1674.76,
+      "text": "don't need to pay anything for the year either. So if we did pay it",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:55,260",
+      "end": "00:27:58,760",
+      "start_s": 1675.26,
+      "end_s": 1678.76,
+      "text": "off in 12 payments, let's say it",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:27:59,260",
+      "end": "00:27:59,280",
+      "start_s": 1679.26,
+      "end_s": 1679.28,
+      "text": "would be.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:05,600",
+      "end": "00:28:09,120",
+      "start_s": 1685.6,
+      "end_s": 1689.12,
+      "text": "A little bit over 2,000amonth. Because it's within a",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:09,620",
+      "end": "00:28:12,960",
+      "start_s": 1689.62,
+      "end_s": 1692.96,
+      "text": "year. Within a year. But then I think the terms actually go",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:13,460",
+      "end": "00:28:15,770",
+      "start_s": 1693.46,
+      "end_s": 1695.77,
+      "text": "really, really close. It's like four, five years of,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:17,370",
+      "end": "00:28:20,530",
+      "start_s": 1697.37,
+      "end_s": 1700.53,
+      "text": "I think 9.99 from there. But the nice thing",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:21,030",
+      "end": "00:28:25,770",
+      "start_s": 1701.03,
+      "end_s": 1705.77,
+      "text": "though is let's say you don't pay it off in full. Let's say you go",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:26,270",
+      "end": "00:28:29,650",
+      "start_s": 1706.27,
+      "end_s": 1709.65,
+      "text": "to the year and maybe you put 18,000 down. So we still have",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:30,150",
+      "end": "00:28:31,290",
+      "start_s": 1710.15,
+      "end_s": 1711.29,
+      "text": "a remaining balance of.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:37,770",
+      "end": "00:28:41,370",
+      "start_s": 1717.77,
+      "end_s": 1721.37,
+      "text": "Still remaining balance of 8,422. What then happens",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:41,870",
+      "end": "00:28:47,010",
+      "start_s": 1721.87,
+      "end_s": 1727.01,
+      "text": "is that interest only applies to that remaining balance. So we only get the",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:47,510",
+      "end": "00:28:51,330",
+      "start_s": 1727.51,
+      "end_s": 1731.33,
+      "text": "remaining balance. So that would then divide",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:51,830",
+      "end": "00:28:55,370",
+      "start_s": 1731.83,
+      "end_s": 1735.37,
+      "text": "it by. Yeah,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:55,870",
+      "end": "00:28:59,090",
+      "start_s": 1735.87,
+      "end_s": 1739.09,
+      "text": "so we just get that remaining. Amount and then divide it",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:28:59,590",
+      "end": "00:29:02,330",
+      "start_s": 1739.59,
+      "end_s": 1742.33,
+      "text": "by 60. That would be like your monthly payment.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:03,690",
+      "end": "00:29:07,050",
+      "start_s": 1743.69,
+      "end_s": 1747.05,
+      "text": "For five more years. But yeah, but then you can pay it off",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:07,550",
+      "end": "00:29:10,710",
+      "start_s": 1747.55,
+      "end_s": 1750.71,
+      "text": "early and it's no big deal. Of course, I get it. Okay,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:11,670",
+      "end": "00:29:15,670",
+      "start_s": 1751.67,
+      "end_s": 1755.67,
+      "text": "so look, I like to speak with my wife about all the options.",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:15,990",
+      "end": "00:29:19,350",
+      "start_s": 1755.99,
+      "end_s": 1759.35,
+      "text": "Email me these and then of course",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:19,850",
+      "end": "00:29:23,910",
+      "start_s": 1759.85,
+      "end_s": 1763.91,
+      "text": "I'll. Let's cover the what you did today and then I'll",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:24,410",
+      "end": "00:29:28,350",
+      "start_s": 1764.41,
+      "end_s": 1768.35,
+      "text": "just discuss this with my wife. Sure. Yeah. I like the idea of the",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:28,850",
+      "end": "00:29:32,470",
+      "start_s": 1768.85,
+      "end_s": 1772.47,
+      "text": "thing being quieter and more efficient. Yeah. And not having gas leaks",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:32,970",
+      "end": "00:29:37,140",
+      "start_s": 1772.97,
+      "end_s": 1777.14,
+      "text": "in the future. Yeah. So how about this? Let me bring the estimates",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:37,640",
+      "end": "00:29:40,620",
+      "start_s": 1777.64,
+      "end_s": 1780.62,
+      "text": "down to just two of them. I'll just eliminate this one,",
+      "stage": "incentives",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:41,180",
+      "end": "00:29:44,780",
+      "start_s": 1781.18,
+      "end_s": 1784.78,
+      "text": "eliminate that one. And the only thing I",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:45,280",
+      "end": "00:29:48,380",
+      "start_s": 1785.28,
+      "end_s": 1788.38,
+      "text": "just want to make sure is clear on my end it would be so much",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:48,880",
+      "end": "00:29:53,380",
+      "start_s": 1788.88,
+      "end_s": 1793.38,
+      "text": "easier if I didn't have to charge for the repair today and",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:53,880",
+      "end": "00:29:56,980",
+      "start_s": 1793.88,
+      "end_s": 1796.98,
+      "text": "if we actually just basically considered it as a complimentary thing for",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:29:57,480",
+      "end": "00:30:01,760",
+      "start_s": 1797.48,
+      "end_s": 1801.76,
+      "text": "you. So if we did feel comfortable with",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:03,040",
+      "end": "00:30:06,720",
+      "start_s": 1803.04,
+      "end_s": 1806.72,
+      "text": "signing what that would just look like on your end would",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:07,220",
+      "end": "00:30:10,640",
+      "start_s": 1807.22,
+      "end_s": 1810.64,
+      "text": "just be a $1,000 down payment. The other",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:11,140",
+      "end": "00:30:15,040",
+      "start_s": 1811.14,
+      "end_s": 1815.04,
+      "text": "thing is we can see what options you qualify for in regards to financing.",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:15,600",
+      "end": "00:30:18,880",
+      "start_s": 1815.6,
+      "end_s": 1818.88,
+      "text": "And if that's the case, if we have financing, then I don't",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:19,380",
+      "end": "00:30:22,840",
+      "start_s": 1819.38,
+      "end_s": 1822.84,
+      "text": "even need a down payment today. We would just do just the financing side of",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:23,340",
+      "end": "00:30:26,680",
+      "start_s": 1823.34,
+      "end_s": 1826.68,
+      "text": "it. And we do come with. Every contractor",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:27,180",
+      "end": "00:30:30,820",
+      "start_s": 1827.18,
+      "end_s": 1830.82,
+      "text": "that's reputable comes with this guarantee here. So as you're talking to your",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:31,320",
+      "end": "00:30:35,060",
+      "start_s": 1831.32,
+      "end_s": 1835.06,
+      "text": "wife, anything weird comes up, we even have this notice right here.",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:35,560",
+      "end": "00:30:39,100",
+      "start_s": 1835.56,
+      "end_s": 1839.1,
+      "text": "So we always have a reputable three day right to cancel. No,",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:39,600",
+      "end": "00:30:43,340",
+      "start_s": 1839.6,
+      "end_s": 1843.34,
+      "text": "we won't do that today. Just send me the, I'll talk to",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:43,840",
+      "end": "00:30:47,620",
+      "start_s": 1843.84,
+      "end_s": 1847.62,
+      "text": "her and then we'll make a decision. Absolutely. And then within",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:48,120",
+      "end": "00:30:52,260",
+      "start_s": 1848.12,
+      "end_s": 1852.26,
+      "text": "15 days I will completely credit that back towards it. Okay. So I'm",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:52,760",
+      "end": "00:30:57,320",
+      "start_s": 1852.76,
+      "end_s": 1857.32,
+      "text": "gonna pretty his estimates up a little bit more and I'll include, include the",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:30:57,800",
+      "end": "00:31:01,640",
+      "start_s": 1857.8,
+      "end_s": 1861.64,
+      "text": "duct sealing promotion. And because tech",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:01,880",
+      "end": "00:31:05,600",
+      "start_s": 1861.88,
+      "end_s": 1865.6,
+      "text": "is needing a hers test, we actually just",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:06,100",
+      "end": "00:31:09,920",
+      "start_s": 1866.1,
+      "end_s": 1869.92,
+      "text": "kind of have to do that anyways. So I'm going to modify it",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:10,420",
+      "end": "00:31:12,600",
+      "start_s": 1870.42,
+      "end_s": 1872.6,
+      "text": "a little bit. And what you'll see that's new when I send it to you",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:13,100",
+      "end": "00:31:17,080",
+      "start_s": 1873.1,
+      "end_s": 1877.08,
+      "text": "is permit and hers test. You'll see a duct seal cost.",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:17,400",
+      "end": "00:31:22,470",
+      "start_s": 1877.4,
+      "end_s": 1882.47,
+      "text": "But then if you keep scrolling down, you would see a it",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:22,970",
+      "end": "00:31:26,630",
+      "start_s": 1882.97,
+      "end_s": 1886.63,
+      "text": "credited back as a promotion, so. So, great. We'll go ahead.",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:26,710",
+      "end": "00:31:30,310",
+      "start_s": 1886.71,
+      "end_s": 1890.31,
+      "text": "I'll eliminate the both of the gas options and",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:30,390",
+      "end": "00:31:34,470",
+      "start_s": 1890.39,
+      "end_s": 1894.47,
+      "text": "we'll stay with the Bryant",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:34,870",
+      "end": "00:31:40,790",
+      "start_s": 1894.87,
+      "end_s": 1900.79,
+      "text": "and the Bosch. Yes, and very",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:41,290",
+      "end": "00:31:45,110",
+      "start_s": 1901.29,
+      "end_s": 1905.11,
+      "text": "cool. And let me go ahead and",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:45,610",
+      "end": "00:31:48,770",
+      "start_s": 1905.61,
+      "end_s": 1908.77,
+      "text": "get the $1,000 for today. 1,900. So do you need",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:31:49,270",
+      "end": "00:31:50,050",
+      "start_s": 1909.27,
+      "end_s": 1910.05,
+      "text": "a Visa or MasterCard?",
+      "stage": "closing",
+      "speaker": "Customer"
+    },
+    {
+      "start": "00:31:52,850",
+      "end": "00:31:54,130",
+      "start_s": 1912.85,
+      "end_s": 1914.13,
+      "text": "I think it's a MasterCard.",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:32:01,970",
+      "end": "00:32:04,930",
+      "start_s": 1921.97,
+      "end_s": 1924.93,
+      "text": "If I can find it. Always important.",
+      "stage": "closing",
+      "speaker": "Technician"
+    },
+    {
+      "start": "00:32:06,450",
+      "end": "00:32:08,770",
+      "start_s": 1926.45,
+      "end_s": 1928.77,
+      "text": "There you go. Great. It's on the back.",
+      "stage": "closing",
+      "speaker": "Technician"
+    }
+  ]
+}
